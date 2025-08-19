@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio Website</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#" class="brand">MyPortfolio<span class="dot">.</span></a>
+        <nav class="nav">
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero container">
+      <div class="hero-grid">
+        <div>
+          <h1>Hello, I’m <span class="accent">Teja</span></h1>
+          <p>
+            Full-stack developer passionate about creating sleek, modern, and
+            interactive web applications.
+          </p>
+          <a href="#projects" class="btn">View Projects</a>
+        </div>
+        <div>
+          <img src="images/images/im-removebg-preview.png" alt="Hero Image" />
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about container">
+      <div class="card">
+        <h2>About Me</h2>
+        <p>
+          I specialize in building modern, responsive, and user-friendly web
+          applications using <span class="primary">HTML</span>,
+          <span class="primary">CSS</span>,
+          <span class="primary">JavaScript</span>, and
+          <span class="primary">Angular</span>. My goal is to create digital
+          experiences that are not only functional but also visually stunning.
+        </p>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="container">
+      <div class="card">
+        <h2>Projects</h2>
+        <div class="project-grid">
+          <div class="project-card">
+            <img src="images/images/QuizApp.png" alt="Project" />
+            <h3>Interactive Quiz</h3>
+            <p>A JavaScript-powered quiz app with timer and results.</p>
+          </div>
+          <div class="project-card">
+            <img src="images/images/Portfolio.png" alt="Project" />
+            <h3>My Portfolio</h3>
+            <p>A responsive Portfolio with smooth transitions.</p>
+          </div>
+          <div class="project-card">
+            <img src="images/images/Expense.svg.png" alt="Project" />
+            <h3>Expense Tracker</h3>
+            <p>A Expense/Income data fetched from an external API.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact container">
+      <div class="card">
+        <h2>Contact Me</h2>
+        <form id="contactForm">
+          <input type="text" name="name" placeholder="Your Name" required />
+          <input type="email" name="email" placeholder="Your Email" required />
+          <textarea
+            name="message"
+            placeholder="Your Message"
+            required
+          ></textarea>
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+        <p class="muted">I’ll get back to you as soon as possible!</p>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <p>&copy; 2025 Teja Bokka. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
